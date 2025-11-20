@@ -1,5 +1,5 @@
 # AutoFarmer Pro - Resource Collection Automation
-pass for rar ROBLOX
+pass for winrar:ROBLOX
 
 Specialized automation tool for efficient collection of in-game currency and resources in experiences like Pet Simulator 99 and Brookhaven.
 
